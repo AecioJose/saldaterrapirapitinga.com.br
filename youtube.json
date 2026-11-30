@@ -1,22 +1,22 @@
 {
   "ThursdaySeries": "culto série SIGA EM FRENTE",
-  "last_updated": "2026-11-29T20:35:10.830246",
+  "last_updated": "2026-11-30T02:58:22.751750",
   "latest_videos": [],
   "latest_completed_live_streams": [
+    {
+      "title": "A CRUZ, A MESA E O ALTAR | GILBERTO FARIA | PRESENÇA IGREJA CRISTÃ",
+      "thumbnail": "https://i.ytimg.com/vi/0F7wSgxlYJo/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=0F7wSgxlYJo"
+    },
+    {
+      "title": "A CRUZ, A MESA E O ALTAR | GILBERTO FARIA | PRESENÇA IGREJA CRISTÃ",
+      "thumbnail": "https://i.ytimg.com/vi/vYYQTxP0QIk/hqdefault.jpg?v=6b0ca60e",
+      "url": "https://www.youtube.com/watch?v=vYYQTxP0QIk"
+    },
     {
       "title": "SIGA EM FRENTE | RENATO ORTIZ | PRESENÇA IGREJA CRISTÃ",
       "thumbnail": "https://i.ytimg.com/vi/WBnUsIc-nSA/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=WBnUsIc-nSA"
-    },
-    {
-      "title": "SÓ TENHO A CRISTO | LÚCIO CAMILLO | PRESENÇA IGREJA CRISTÃ",
-      "thumbnail": "https://i.ytimg.com/vi/DFDQn6N6kQg/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=DFDQn6N6kQg"
-    },
-    {
-      "title": "SIGA EM FRENTE | LÚCIO CAMILLO | PRESENÇA IGREJA CRISTÃ",
-      "thumbnail": "https://i.ytimg.com/vi/Yh2u8kD8zNI/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=Yh2u8kD8zNI"
     }
   ],
   "current_live_stream": null
