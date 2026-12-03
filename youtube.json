@@ -1,8 +1,13 @@
 {
-  "ThursdaySeries": "culto série SIGA EM FRENTE",
-  "last_updated": "2026-12-02T07:36:12.172699",
+  "ThursdaySeries": "culto série DEUS NÃO MUDA",
+  "last_updated": "2026-12-03T12:18:40.822384",
   "latest_videos": [],
   "latest_completed_live_streams": [
+    {
+      "title": "DEUS NÃO MUDA | LÚCIO CAMILLO | PRESENÇA IGREJA CRISTÃ",
+      "thumbnail": "https://i.ytimg.com/vi/rkUk4y9LlZY/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=rkUk4y9LlZY"
+    },
     {
       "title": "A CRUZ, A MESA E O ALTAR | GILBERTO FARIA | PRESENÇA IGREJA CRISTÃ",
       "thumbnail": "https://i.ytimg.com/vi/vYYQTxP0QIk/hqdefault.jpg",
@@ -12,11 +17,6 @@
       "title": "A CRUZ, A MESA E O ALTAR | GILBERTO FARIA | PRESENÇA IGREJA CRISTÃ",
       "thumbnail": "https://i.ytimg.com/vi/0F7wSgxlYJo/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=0F7wSgxlYJo"
-    },
-    {
-      "title": "SIGA EM FRENTE | RENATO ORTIZ | PRESENÇA IGREJA CRISTÃ",
-      "thumbnail": "https://i.ytimg.com/vi/WBnUsIc-nSA/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=WBnUsIc-nSA"
     }
   ],
   "current_live_stream": null
