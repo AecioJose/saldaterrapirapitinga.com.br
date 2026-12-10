@@ -1,8 +1,13 @@
 {
   "ThursdaySeries": "culto série DEUS NÃO MUDA",
-  "last_updated": "2026-12-08T21:47:17.456818",
+  "last_updated": "2026-12-10T00:38:00.111618",
   "latest_videos": [],
   "latest_completed_live_streams": [
+    {
+      "title": "DEUS NÃO MUDA | VANESSA TORQUATO | PRESENÇA IGREJA CRISTÃ",
+      "thumbnail": "https://i.ytimg.com/vi/KxFpez49dtQ/hqdefault.jpg?v=6b19d652",
+      "url": "https://www.youtube.com/watch?v=KxFpez49dtQ"
+    },
     {
       "title": "VOLTE A VIVER | LÚCIO CAMILLO | PRESENÇA IGREJA CRISTÃ",
       "thumbnail": "https://i.ytimg.com/vi/_lxqDD9Ye_Q/hqdefault.jpg",
@@ -12,11 +17,6 @@
       "title": "DEUS NÃO MUDA | LÚCIO CAMILLO | PRESENÇA IGREJA CRISTÃ",
       "thumbnail": "https://i.ytimg.com/vi/rkUk4y9LlZY/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=rkUk4y9LlZY"
-    },
-    {
-      "title": "A CRUZ, A MESA E O ALTAR | GILBERTO FARIA | PRESENÇA IGREJA CRISTÃ",
-      "thumbnail": "https://i.ytimg.com/vi/vYYQTxP0QIk/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=vYYQTxP0QIk"
     }
   ],
   "current_live_stream": null
