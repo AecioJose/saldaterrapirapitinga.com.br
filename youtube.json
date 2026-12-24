@@ -1,8 +1,13 @@
 {
   "ThursdaySeries": "culto série DEUS NÃO MUDA",
-  "last_updated": "2026-12-23T17:03:10.002264",
+  "last_updated": "2026-12-24T17:03:57.528756",
   "latest_videos": [],
   "latest_completed_live_streams": [
+    {
+      "title": "DEUS NÃO MUDA | VANESSA TORQUATO | PRESENÇA IGREJA CRISTÃ",
+      "thumbnail": "https://i.ytimg.com/vi/KIXubKXn0dc/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=KIXubKXn0dc"
+    },
     {
       "title": "DEUS NÃO MUDA | LÚCIO CAMILLO | PRESENÇA IGREJA CRISTÃ",
       "thumbnail": "https://i.ytimg.com/vi/RUTA-9MDCCw/hqdefault.jpg",
@@ -12,11 +17,6 @@
       "title": "CRISTO E SUAS LINHAS DE MOR | ESPETACULO DE NATAL | PRESENÇA IGREJA CRISTÃ",
       "thumbnail": "https://i.ytimg.com/vi/OBBdNcHk5wE/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=OBBdNcHk5wE"
-    },
-    {
-      "title": "DEUS NÃO MUDA | VANESSA TORQUATO | PRESENÇA IGREJA CRISTÃ",
-      "thumbnail": "https://i.ytimg.com/vi/KxFpez49dtQ/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=KxFpez49dtQ"
     }
   ],
   "current_live_stream": null
